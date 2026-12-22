@@ -57,4 +57,4 @@ Single-file HTML app, [pdf.js](https://mozilla.github.io/pdf.js/), [Tesseract.js
 
 ## Author
 
-**Ahmad Raza** — [Ahmad Digital Studio](https://ahmadrazaa.me) · [Portfolio — ahmadrazaa.me](https://ahmadrazaa.me) · [GitHub](https://github.com/Ahmadraza970)
+**Ahmad Raza** — Freelancer at [Creatyve Digital — Website & SEO](https://creatyve.tech) · [Portfolio — ahmadrazaa.me](https://ahmadrazaa.me) · [GitHub](https://github.com/Ahmadraza970)
